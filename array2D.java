@@ -2,7 +2,7 @@ import java.util.*;
 public class array2D {
     public static void main(String[] args){
         Scanner sc= new Scanner(System.in);
-        /*System.out.print("Enter the no.of.row: ");
+        System.out.print("Enter the no.of.row: ");
         int rows = sc.nextInt();
         System.out.print("\nEnter the no.of.column: ");
         int columns = sc.nextInt();
@@ -49,11 +49,11 @@ public class array2D {
             }
             System.out.print("\nNext section\n");
         }
-        System.out.print(Arrays.deepToString(array3d));/* */
+        System.out.print(Arrays.deepToString(array3d));
 
                                                     // Addition in Matrix  2D//
                             
-        /*System.out.print("Enter the no.of.rows for the matrix: ");
+        System.out.print("Enter the no.of.rows for the matrix: ");
         int r = sc.nextInt();
         System.out.print("Enter the no.of.columns for the matrix: ");
         int c = sc.nextInt();
@@ -179,7 +179,7 @@ public class array2D {
                 System.out.print(a[j][i]+" ");
             }
             System.out.println();
-        }/* */
+        }
         int [][] matrix = {{10,20,30},{40,50,60}};
         int row = matrix.length;
         int col = matrix[0].length;
